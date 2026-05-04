@@ -27,3 +27,41 @@ body {
     color: var(--primary-gold);
     letter-spacing: -2px;
 }
+
+header {
+    background-color: rgba(0, 0, 0, 0.9);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 6%;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.nav-menu {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.content-section {
+    padding: 50px 6%;
+}
+
+.section-title {
+    font-family: 'Merriweather', serif;
+    margin-bottom: 25px;
+    border-left: 4px solid var(--primary-gold);
+    padding-left: 15px;
+}
+
+.movie-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 25px;
+}
+
+.movie-desc {
+    padding: 15px;
+}
