@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:wght@400;900&display=swap');
+
+:root {
+    --primary-gold: #d4af37;
+    --bg-dark: #0b0b0b;
+    --card-bg: #1a1a1a;
+    --text-white: #ffffff;
+    --text-muted: #888;
+    --nav-gray: #bbb;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bg-dark);
+    color: var(--text-white);
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.logo-xxi {
+    font-family: 'Merriweather', serif;
+    font-weight: 900;
+    color: var(--primary-gold);
+    letter-spacing: -2px;
+}
