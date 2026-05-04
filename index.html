@@ -1,73 +1,75 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="id">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Cinema XXI | Home</title>
-  </head>
-  <body>
+    <link rel="stylesheet" href="responsive.css">
+</head>
+<body>
     <header>
-      <h1>XXI</h1>
-      <nav>
-        <ul>
-          <li><a href="#">Home</a></li>
-          <li><a href="#">Playing Now</a></li>
-          <li><a href="#">Coming Soon</a></li>
-          <li><a href="#">Profile</a></li>
-        </ul>
-      </nav>
-      <div>
-        <button class="btn-login">Login</button>
-      </div>
+        <h1 class="logo-xxi">XXI</h1>
+        <nav>
+            <ul class="nav-menu">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Playing Now</a></li>
+                <li><a href="#">Coming Soon</a></li>
+                <li><a href="#">Profile</a></li>
+            </ul>
+        </nav>
+        <div class="header-action">
+            <button class="btn-login">Login</button>
+        </div>
     </header>
 
     <main>
-      <section>
-        <div>
-          <div>
-            <span>Now Playing</span>
-            <h2>DUNE: PART TWO</h2>
-            <p>
-              Perjalanan epik Paul Atreides berlanjut dalam peperangan
-              memperebutkan masa depan Arrakis.
-            </p>
-            <div>
-              <button class="btn-primary">Trailer</button>
-              <button class="btn-secondary">Jadwal</button>
+        <section class="hero-home">
+            <div class="hero-overlay">
+                <div class="hero-info">
+                    <span class="badge">Now Playing</span>
+                    <h2>DUNE: PART TWO</h2>
+                    <p>Perjalanan epik Paul Atreides berlanjut dalam peperangan memperebutkan masa depan Arrakis.</p>
+                    <div class="hero-buttons">
+                        <button class="btn-primary">Trailer</button>
+                        <button class="btn-secondary">Jadwal</button>
+                    </div>
+                </div>
             </div>
-          </div>
-        </div>
-      </section>
+        </section>
 
-      <section>
-        <h3>Sedang Tayang</h3>
-        <div>
-          <div>
-            <div>
-              <h4>The Odyssey</h4>
-              <p>Adventure | 13+</p>
+        <section class="content-section">
+            <h3 class="section-title">Sedang Tayang</h3>
+            <div class="movie-grid">
+                <div class="movie-card">
+                    <img src="images/theodyssey.jpg" alt="Poster">
+                    <div class="movie-desc">
+                        <h4>The Odyssey</h4>
+                        <p>Adventure | 13+</p>
+                    </div>
+                </div>
+                <div class="movie-card">
+                    <img src="images/projecthailmary.jpg" alt="Poster">
+                    <div class="movie-desc">
+                        <h4>Project hail Mary</h4>
+                        <p>Sci-Fi | 13+</p>
+                    </div>
+                </div>
+                <div class="movie-card">
+                    <img src="images/thegreatgatsby.jpg" alt="Poster">
+                    <div class="movie-desc">
+                        <h4>The Great Gatsby</h4>
+                        <p>Romance | 17+</p>
+                    </div>
+                </div>
+                <div class="movie-card">
+                    <img src="images/thegodfather.jpg" alt="Poster">
+                    <div class="movie-desc">
+                        <h4>The Godfather</h4>
+                        <p>Crime | 17+</p>
+                    </div>
+                </div>
             </div>
-          </div>
-          <div>
-            <div>
-              <h4>Project hail Mary</h4>
-              <p>Sci-Fi | 13+</p>
-            </div>
-          </div>
-          <div>
-            <div>
-              <h4>The Great Gatsby</h4>
-              <p>Romance | 17+</p>
-            </div>
-          </div>
-          <div>
-            <div>
-              <h4>The Godfather</h4>
-              <p>Crime | 17+</p>
-            </div>
-          </div>
-        </div>
-      </section>
+        </section>
     </main>
-  </body>
+</body>
 </html>
